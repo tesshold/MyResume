@@ -1,0 +1,146 @@
+/* My Avatar (Callie) Styling */
+body {
+    font-family: Georgia, 'Times New Roman', Times, serif; 
+    font-size: 18px;
+    color: black; 
+    background-color: #c5e09a;
+    margin: 0
+}
+
+h1 {
+    font-family: Impact, Haettenschweiler, 'Arial Narrow Bold', sans-serif;
+    font-size: 40px;;
+    font-weight: 700;
+    text-align: center;
+    color: rgb(75, 34, 93);
+    margin: 0
+}
+h2, h3 {
+    color: #aaa2ff;
+}
+
+#top {
+    background-color: #ffe4ea;
+    scroll-margin-top: 20px;
+}
+
+.site-header {
+    background-color: #355c7d;
+    padding: 20px;
+    margin: 70px;
+    border-width: 20px;
+    border-color: pink;
+    border-style: groove;
+}
+
+a {
+    color: rgb(100, 134, 41);
+    font-weight: bold;
+    text-decoration: none;
+}
+
+a:hover {
+    text-decoration: underline;
+}
+
+.page-content {
+    width: 85%;
+    max-width: 1000px;
+    margin: 0 auto;
+}
+
+.content-div {
+    margin: 52px 0;
+}
+
+.intro {
+    background-color: rgb(245, 255, 223);
+    padding: 24px;
+    border: 8px solid #aad7ff;
+}
+
+.image-demo {
+    background-image: url("../images/2010_06_Ty\ and\ Kaitlin\ Wedding\ \(645\).jpg");
+    background-repeat: no-repeat;
+    background-size: cover;
+    background-position: center;
+    padding: 48px 24px;
+    border: rgb(254, 255, 202) 15px solid;
+}
+
+.image-repeat {
+    background-image: url("../images/cal.png");
+    background-repeat: repeat;
+    background-size: contain;
+    padding: 48px 24px;
+}
+
+.size-example {
+    width: 250px;
+    height: 120px;
+    background-color: rgb(255, 208, 222);
+    border: 3px solid rgb(125, 78, 97);
+    padding: 16px;
+}
+
+.position-example {
+    position: relative;
+    height: 260px;
+    background-color: #f5fdbf;
+    border: 3px rgb(189, 239, 222) solid;
+    padding: 16px;
+}
+
+.relative-box {
+    position: relative;
+    top: 20px;
+    left: 20px;
+    width: 140px;
+    height: 70px;
+    background-color: rgb(224, 255, 195);
+    border: 3px solid rgb(52, 97, 12);
+    text-align: center;
+}
+
+.absolute-box {
+    position: relative;
+    top: 30px;
+    left: 20px;
+    width: 140px;
+    height: 70px;
+    background-color: rgb(47, 78, 18);
+    border: 3px solid rgb(251, 194, 223);
+    text-align: center;
+}
+
+.z-box {
+    position: absolute;
+    width: 150px;
+    height: 90px;
+    color: white;
+    text-align: center;
+}
+
+.front {
+    z-index: 2; 
+    background-color: pink;
+    left: 350px;
+    bottom: 50px;
+}
+
+.back {
+    z-index: 1;
+    background-color: purple;
+    left: 400px;
+    bottom: 45px;
+}
+
+.fixed-note {
+    position: fixed;
+    right: 16px;
+    bottom: 16px;
+    background-color: rgb(219, 191, 255);
+    color: white;
+    padding: 10px 14px;
+    border: 2px solid pink;
+}
